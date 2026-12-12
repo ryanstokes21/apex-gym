@@ -11,4 +11,21 @@
 
     gap: 10px;
   }
+
+  .trainers-content {
+    height: 80vh;
+  }
+  .trainers {
+    height: 100%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    place-content: center;
+  }
+
+  .trainer-card {
+    grid-template-areas:
+      'image trainer'
+      'image bio';
+    grid-template-rows: auto 1fr;
+  }
 }

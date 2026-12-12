@@ -112,26 +112,38 @@ header {
 }
 
 .trainer-card {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas:
+    'image trainer'
+    'bio bio';
+  gap: 15px;
+  align-items: start;
   background-color: #2c2c2c;
   padding: 1rem;
   margin: 0 1rem;
   border: 1px solid #b4b3b3;
   border-radius: 8px;
-  .card-header {
-    display: flex;
-    margin-bottom: 1rem;
 
-    .img-container {
-      max-width: 25%;
-      margin-right: 1rem;
-    }
+  .img-container {
+    max-width: 100%;
+    margin-right: 1rem;
+    grid-area: image;
+  }
 
-    img {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      object-position: center 25%;
-      display: block;
-    }
+  img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+  }
+
+  .trainer {
+    grid-area: trainer;
+  }
+
+  .bio {
+    grid-area: bio;
   }
 }
