@@ -34,7 +34,7 @@ This project was created to strengthen my frontend development skills, with an e
 
 ## Live Demo
 
-Coming soon.
+[APEX Fitness](https://ryanstokes21.github.io/apex-gym/)
 
 ## Running Locally
 
